@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1500 1000"><defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs><rect width="1500" height="1000" fill="#ffffff"/><text x="40" y="50" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" text-anchor="start" font-weight="bold" fill="#222">ESP32-S3 Wireless Bridge — wiring</text>
+<text x="40" y="80" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#555">Keyboard / mouse → Bluetooth LE     ·     USB printer → WiFi (port 9100)</text>
+<rect x="400" y="150" width="340" height="540" rx="10" fill="#1d3b5a" stroke="#0f2236" stroke-width="3"/>
+<text x="570.0" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#fff">ESP32-S3-DevKitC-1</text>
+<text x="570.0" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#cfe0f0">(N16R8 or N8R2 clone)</text>
+<rect x="440" y="230" width="150" height="120" rx="4" fill="#c9ccd1" stroke="#888" stroke-width="2"/>
+<text x="515" y="285" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#333">ESP32-S3</text>
+<text x="515" y="307" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#333">WROOM-1</text>
+<circle cx="460" cy="520" r="11" fill="#fff" stroke="#9467bd" stroke-width="4"/>
+<text x="480" y="516" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#fff">RGB LED</text>
+<text x="480" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#cfe0f0">GPIO48 = status</text>
+<rect x="470" y="684" width="64" height="26" rx="6" fill="#bfc3c8" stroke="#666" stroke-width="2"/>
+<text x="502" y="672" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#fff">COM</text>
+<rect x="610" y="684" width="64" height="26" rx="6" fill="#bfc3c8" stroke="#666" stroke-width="2"/>
+<text x="642" y="672" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#fff">USB</text>
+<text x="460" y="736" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="bold" fill="#444">COM port (UART):</text>
+<text x="460" y="754" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#444">power + Serial Monitor</text>
+<text x="684" y="736" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#444">USB port (OTG):</text>
+<text x="684" y="754" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#a33" font-style="italic">leave empty</text>
+<rect x="734" y="254" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="726" y="265" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#fff">5V</text>
+<rect x="734" y="384" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="726" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#fff">GPIO19 · USB D−</text>
+<rect x="734" y="444" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="726" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#fff">GPIO20 · USB D+</text>
+<rect x="734" y="574" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="726" y="585" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#fff">GND</text>
+<rect x="1080" y="140" width="170" height="500" rx="10" fill="#2b2b2b" stroke="#111" stroke-width="3"/>
+<text x="1165.0" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#fff">USB-A female</text>
+<text x="1165.0" y="194" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#ddd">breakout board</text>
+<rect x="1074" y="254" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="1094" y="265" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#fff">VBUS</text>
+<rect x="1074" y="384" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="1094" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#fff">D−</text>
+<rect x="1074" y="444" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="1094" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#fff">D+</text>
+<rect x="1074" y="574" width="12" height="12" fill="#f4c542" stroke="#8a6d00" stroke-width="1.5"/>
+<text x="1094" y="585" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#fff">GND</text>
+<rect x="1242" y="380" width="34" height="80" rx="3" fill="#c8c8c8" stroke="#555" stroke-width="2"/>
+<rect x="1248" y="392" width="22" height="56" rx="2" fill="#2b2b2b" stroke="#555" stroke-width="1"/>
+<polyline points="746,260 810.0,260" fill="none" stroke="#d62728" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="810.0" y="249" width="56" height="22" rx="4" fill="#fff" stroke="#333" stroke-width="2.5"/>
+<polyline points="810.0,260 866.0,260" fill="none" stroke="#333" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="866.0,260 930,260" fill="none" stroke="#d62728" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="838.0" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222">F1  PTC 500 mA</text>
+<circle cx="1010" cy="260" r="5" fill="#d62728"/>
+<polyline points="930,260 1074,260" fill="none" stroke="#d62728" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1010,260 1010,230.0" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="996,230.0 1024,230.0" fill="none" stroke="#333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M996,217.0 Q1010,224.0 1024,217.0" fill="none" stroke="#333" stroke-width="3"/>
+<polyline points="1010,221.0 1010,190" fill="none" stroke="#333" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1032" y="235.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">+</text>
+<text x="990" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="bold" fill="#222">C1  100 µF 10 V</text>
+<polyline points="1010,190 1010,180" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="996,180 1024,180" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1001,174 1019,174" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1006,168 1014,168" fill="none" stroke="#222222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="746,390 1074,390" fill="none" stroke="#777" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="746,390 1074,390" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="746,450 1074,450" fill="none" stroke="#2ca02c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="910" y="425" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#555" font-style="italic">keep ≤ 10 cm, twist the two together</text>
+<polyline points="746,580 1074,580" fill="none" stroke="#222222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1282" y1="420" x2="1320" y2="420" stroke="#555" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="1330" y="320" width="150" height="200" rx="10" fill="#eef6ee" stroke="#2ca02c" stroke-width="2"/>
+<text x="1405" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Keyboard</text>
+<text x="1405" y="376" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Mouse</text>
+<text x="1405" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#222">Printer</text>
+<text x="1405" y="424" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222"></text>
+<text x="1405" y="448" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">or a powered</text>
+<text x="1405" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">USB hub</text>
+<text x="1405" y="496" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">for all three</text>
+<rect x="410" y="820" width="260" height="70" rx="10" fill="#fdeaea" stroke="#d62728" stroke-width="2"/>
+<text x="540" y="850" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">5 V USB charger / power bank</text>
+<text x="540" y="872" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#555">≥ 2 A  (or your laptop for testing)</text>
+<polyline points="502,820 502,710" fill="none" stroke="#555" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="512" y="790" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#555">USB-C cable</text>
+<rect x="40" y="150" width="260" height="134" rx="8" fill="#fafafa" stroke="#bbb" stroke-width="1.5"/>
+<text x="54" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222">Wire colours</text>
+<polyline points="56,191 100,191" fill="none" stroke="#d62728" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="196" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">5 V / VBUS</text>
+<polyline points="56,217 100,217" fill="none" stroke="#777" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="56,217 100,217" fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="222" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">USB D−</text>
+<polyline points="56,243 100,243" fill="none" stroke="#2ca02c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">USB D+</text>
+<polyline points="56,269 100,269" fill="none" stroke="#222222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="274" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">GND</text>
+<rect x="40" y="330" width="330" height="150" rx="8" fill="#eef4fb" stroke="#8fb3d9" stroke-width="1.5"/>
+<text x="54" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#222">No-solder option</text>
+<text x="54" y="382" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Skip the breakout: plug a USB-C OTG</text>
+<text x="54" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">adapter into the board's USB port and</text>
+<text x="54" y="426" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">bridge the "USB-OTG" solder pads so</text>
+<text x="54" y="448" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">that port gets 5 V. Power still goes</text>
+<text x="54" y="470" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">into the COM port.</text>
+<rect x="40" y="520" width="330" height="172" rx="8" fill="#fff8e6" stroke="#e0b84a" stroke-width="1.5"/>
+<text x="54" y="546" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#222">Status LED</text>
+<text x="54" y="572" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">blinking blue</text>
+<text x="170" y="572" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">waiting for Bluetooth</text>
+<text x="54" y="594" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">blue</text>
+<text x="170" y="594" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">paired</text>
+<text x="54" y="616" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">yellow</text>
+<text x="170" y="616" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">printer joining WiFi</text>
+<text x="54" y="638" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">purple</text>
+<text x="170" y="638" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">printer online</text>
+<text x="54" y="660" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">green</text>
+<text x="170" y="660" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">printing</text>
+<text x="54" y="682" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222">red</text>
+<text x="170" y="682" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">USB host failed</text>
+<rect x="820" y="700" width="640" height="172" rx="8" fill="#f6f6f6" stroke="#bbb" stroke-width="1.5"/>
+<text x="834" y="726" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#222">Notes</text>
+<text x="834" y="752" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Clone boards (YD-ESP32-S3 etc.): bridge the IN-OUT pad, or the 5V pin gives only ~2 V.</text>
+<text x="834" y="774" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Bridge the RGB pad too, or the status LED stays dark.</text>
+<text x="834" y="796" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">C1 stops the board resetting when you hot-plug a device (inrush current).</text>
+<text x="834" y="818" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">F1 cuts power if a cable or device is shorted, protecting the board.</text>
+<text x="834" y="840" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Printers have their own mains power; keyboard + mouse draw ~100 mA each.</text>
+<text x="834" y="862" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#222">D− / D+ go straight to GPIO19 / GPIO20 — no resistors needed.</text></svg>
